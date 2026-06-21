@@ -19,7 +19,7 @@ I specialize in user-centered design and IoT integration, focusing on building s
 
 
 
-## 🚀 About Me
+## About Me
 
 
 
@@ -49,7 +49,7 @@ As a dedicated student and technology enthusiast, I am continuously developing m
 
 
 
-## 🎯 Goals
+## Goals
 
 
 
@@ -67,7 +67,7 @@ As a dedicated student and technology enthusiast, I am continuously developing m
 
 
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 
 
@@ -85,7 +85,7 @@ As a dedicated student and technology enthusiast, I am continuously developing m
 
 
 
-## 🌍 Vision
+##  Vision
 
 
 
@@ -97,12 +97,12 @@ To become a software engineer who builds intelligent and impactful systems that 
 
 
 
-## 📫 Contact
+##  Contact
 
 
 
 - Email: wtheophilusn@gmail.com   
-
+- WhatsApp: +250794750391
 ---
 
 
